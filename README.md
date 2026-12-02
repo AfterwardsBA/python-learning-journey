@@ -1,39 +1,46 @@
-# python-learning-journey
-My Python learning journey - from basics to advanced concepts. Collection of beginner-friendly projects and exercises.
-
 # Python Learning Journey 🐍
 
-## 🚀 About
-This repository documents my Python learning path with practical projects and exercises.
+My first round of learning Python (2025): small beginner projects written while learning the basics.
+This repo is archived as a snapshot. My current, structured journey continues in a new repository.
 
-## 📂 Projects
+## 📂 What's in here
 
-### 🎮 Game Projects
-- **Rock Paper Scissors** - Classic game with computer opponent
-- **Number Guessing Game** - Interactive guessing game
-- **Quiz Game** - Multiple-choice questions with scoring
+### 🎮 Games
+| File | What it does |
+|---|---|
+| `rps_normal.py` | Rock Paper Scissors against a random computer opponent, with functions and a quit option |
+| `rps_funny.py` | Rock Paper Scissors with a twist: the computer "cheats" with a gun in the final round |
+| `number_guessing.py` | Guess a random number from 1 to 100 (prompts in Turkish) |
+| `quiz.py` | 10-question multiple-choice quiz with +10 / −5 scoring |
 
-### 🛒 Practical Applications  
-- **Shopping Cart System** - Product management and order processing
-- **Banking Simulation** - Account operations and transactions
-- **Student Grade Calculator** - GPA calculation system
+### 🛒 Shopping & money
+| File | What it does |
+|---|---|
+| `shop_step1.py` | Price × quantity with tax and an optional discount |
+| `shop_step2.py` | Pick items from a list into a shopping cart |
+| `shopping.py` | Cart with prices, quantities, tax and discount (combines steps 1 and 2) |
+| `concassion_stand.py` | Concession stand menu stored in a dictionary: add/remove/update items, take an order, flexible item names |
+| `ineterst_calculator.py` | Simple interest calculator with input validation |
 
-### 🔧 Utility Tools
-- **Unit Converter** - Convert between different measurement units
-- **Password Generator** - Secure random password creation
-- **To-Do List Manager** - Task organization application
+### 🔧 Utilities
+| File | What it does |
+|---|---|
+| `two_digit_calculator.py` | Calculator for two numbers with + − × ÷ |
+| `weight_convert.py` | kg ↔ lbs converter |
+| `countdown.py` | Countdown timer |
+| `for_loop.py` | Draws a grid of symbols with nested loops |
+| `username_choosing.py` | Username validation rules |
+| `security_check.py` | Card number / password / email format checks with regex |
+| `vigenere.py` | Vigenère cipher encrypt/decrypt |
 
-## 💡 Skills Practiced
-- **Fundamentals**: Variables, loops, conditionals, functions
-- **Data Structures**: Lists, dictionaries, tuples
-- **User Input**: Input handling and validation
-- **File I/O**: Reading and writing files
+## 💡 Concepts practised
+- Variables, arithmetic, strings and f-string formatting
+- `if / elif / else` and input validation
+- `while` and `for` loops, sentinel values, nested loops
+- Functions
+- Lists and dictionaries
+- `try / except` for invalid input
+- `random`, `time` and `re` modules
 
-## 🎯 Learning Path
-1. Basic syntax and concepts
-2. Problem-solving with algorithms
-3. Building interactive applications
-4. Preparing for data analysis
-
----
-*This repository shows my progress from Python beginner to confident programmer.*
+## 🚧 Not covered here
+Files, sets, 2D lists/tables and list algorithms. These are part of my new repository.
